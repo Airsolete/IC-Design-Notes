@@ -32,7 +32,7 @@
 
 根据网友分享：
 https://bbs.eetop.cn/forum.php?mod=viewthread&tid=889106&page=3#pid11313305
-**spectreX或APS中需要设置**最底下的instance preservation。不然，log里面会显示把deepprobe相关的移除掉了，因为是个悬空器件。
+**如果仿真器是SpectreX或APS中需要设置**最底下的instance preservation。不然，log里面会显示把deepprobe相关的移除掉了，因为是个悬空器件。
 spectre默认不删除这些dangling器件。
 
 <img src="../assets/images/image-20260824150816378-1795489530815-1-1795489563278-3.png" alt="image-20260824150816378" style="zoom: 80%;" />
