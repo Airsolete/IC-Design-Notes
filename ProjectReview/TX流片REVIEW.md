@@ -14,7 +14,7 @@
 
 1. 从CIW窗口打开GuardRing界面
 
-<img src="../assets/images/image-20261204132815920.png" alt="image-20261204132815920" style="zoom:50%;" />
+<img src="../assets/images/image-20261204132815920.png" alt="image-20261204132815920" style="zoom:10%;" />
 
 2. 在版图中对模块打上标尺，并选中
 
