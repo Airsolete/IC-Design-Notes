@@ -14,19 +14,19 @@
 
 1. 从CIW窗口打开GuardRing界面
 
-<img src="../assets/images/image-20261204132815920.png" alt="image-20261204132815920" style="zoom:50%;" />
+<img src="../assets/images/image-20261204132815920.png" alt="image-20261204132815920" width="600" />
 
 2. 在版图中对模块打上标尺，并选中
 
-<img src="../assets/images/image-20261204133415266.png" alt="image-20261204133415266" style="zoom: 67%;" />
+<img src="../assets/images/image-20261204133415266.png" alt="image-20261204133415266" width="500" />
 
 3. 先打Nwell，设置如下
 
-<img src="../assets/images/image-20261204133636145.png" alt="image-20261204133636145" style="zoom:67%;" />
+<img src="../assets/images/image-20261204133636145.png" alt="image-20261204133636145" width="400" />
 
 4. Nwell生成后，在**版图中选中生成的Nwell**，再生成Psub，设置如下
 
-<img src="../assets/images/image-20261204133832607.png" alt="image-20261204133832607" style="zoom:67%;" />
+<img src="../assets/images/image-20261204133832607.png" alt="image-20261204133832607" width="400" />
 
 * 图中的距离设置是为了避免后续的DRC报错
 
@@ -52,7 +52,7 @@
 
 ## 全局DRC检查
 
-<img src="../assets/images/image-20261203180925852.png" alt="image-20261203180925852" style="zoom:50%;" />
+<img src="../assets/images/image-20261203180925852.png" alt="image-20261203180925852" width="500" />
 
 ​	由于全局的DRC校验时间过长，在修改版图时，往往需要反复验证，这时候可以通过 **Recipe Editor** 的功能，只勾选部分规则去检查，可以大大提高DRC校验的速度。
 
@@ -62,7 +62,7 @@
 
 ​	通过给MarkNet/UnmarkAllNet设置快捷键方便查看Net的连接情况，对于短路的排查非常有效
 
-<img src="../assets/images/image-20261204104115799.png" alt="image-20261204104115799" style="zoom:50%;" />
+<img src="../assets/images/image-20261204104115799.png" alt="image-20261204104115799" width="400" />
 
 ​	一般情况需要在 **Mark** 选项中取消勾选PO/OD两项，不然有可能出现搜索时间过长/异常短路的情况。
 
